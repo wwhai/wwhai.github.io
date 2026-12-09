@@ -79,6 +79,7 @@ theme: fluid
 # Static game pages are copied verbatim, never passed through a renderer
 skip_render:
   - "games/play/**"
+  - "files/**"
 
 # Deployment
 deploy:
